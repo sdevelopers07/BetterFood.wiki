@@ -1,4 +1,4 @@
-{|style="border-style: solid; border-width: 20px"
+{|style="background-image: url(http://i.imgur.com/U4VJZVg.png);"
 |
 Hello
 |}
