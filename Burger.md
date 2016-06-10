@@ -1,5 +1,3 @@
-# Burger
-
 It's food, which restore 9.5 ![hunger](http://i.imgur.com/WirB4Q4.png), and also adds buffs for 15 seconds:
 * Night Vision
 * Speed
