@@ -3,6 +3,7 @@
 **Mod add delicious burger!**
 
 * [Requirements](Requirements)
-* [Crafting](Crafting)
+* [Items](Items)
+* [Liquids](Liquids)
 * [Cultivation](Cultivation)
 * [Links](Links)
