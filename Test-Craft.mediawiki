@@ -1,4 +1,0 @@
-{|style="background-image: url(http://i.imgur.com/U4VJZVg.png);"
-|
-Hello
-|}
