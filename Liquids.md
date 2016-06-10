@@ -1,2 +1,2 @@
-* [Mayonnaise (Fluid)](Mayonnaise)
-* [Sunflower oil (Fluid)](Sunflower_oil)
+* [Mayonnaise](Mayonnaise)
+* [Sunflower oil](Sunflower_oil)
