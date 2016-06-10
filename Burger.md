@@ -1,6 +1,6 @@
 # Burger
 
-It's food, which restore 9.5 ![hunger](http://i.imgur.com/n6R05I3.png), and also adds buffs for 15 seconds:
+It's food, which restore 9.5 ![hunger](http://i.imgur.com/WirB4Q4.png), and also adds buffs for 15 seconds:
 * Night Vision
 * Speed
 * Haste
