@@ -1,5 +1,5 @@
 Uses for crafting, also can be used as melee weapon.
-Deals ![4.5 heart](http://i.imgur.com/joRWwJL.png)
+Deals ![4.5 heart](http://i.imgur.com/joRWwJL.png) damage.
 
 **Recipe:**
 
