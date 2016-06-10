@@ -1,3 +1,13 @@
-![](http://i.imgur.com/dWzG8HD.gif)|![](http://i.imgur.com/dWzG8HD.gif)
-:-------------------------:|:-------------------------:
-![](http://i.imgur.com/dWzG8HD.gif)|![](http://i.imgur.com/dWzG8HD.gif)
+{| class="wikitable"
+! colspan="2" style="text-align: center;" | [[File:http://i.imgur.com/dWzG8HD.gif|biba]]
+! colspan="2" style="text-align: center;" | [[File:http://i.imgur.com/dWzG8HD.gif|biba]]
+! colspan="2" style="text-align: center;" | [[File:http://i.imgur.com/dWzG8HD.gif|biba]]
+|-
+| colspan="2" style="text-align: center;" | [[File:http://i.imgur.com/dWzG8HD.gif|biba]]
+| colspan="2" style="text-align: center;" | [[File:http://i.imgur.com/dWzG8HD.gif|biba]]
+| colspan="2" style="text-align: center;" | [[File:http://i.imgur.com/dWzG8HD.gif|biba]]
+|-
+| colspan="2" style="text-align: center;" | [[File:http://i.imgur.com/dWzG8HD.gif|biba]]
+| colspan="2" style="text-align: center;" | [[File:http://i.imgur.com/dWzG8HD.gif|biba]]
+| colspan="2" style="text-align: center;" | [[File:http://i.imgur.com/dWzG8HD.gif|biba]]
+|}
